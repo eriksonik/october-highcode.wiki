@@ -264,6 +264,8 @@ console.log(greeting2);
 - [] SQL
 
 
+
+
 ### Спойлер (сворачивающийся блок)
 
 <details><summary>A dropdown list for markdown</summary>
